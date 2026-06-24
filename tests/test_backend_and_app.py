@@ -38,3 +38,20 @@ def test_main_smoke_entrypoint(monkeypatch):
     import app
 
     assert app.main(["--smoke"]) == 0
+
+
+def test_main_gui_path_unpacks_run_gui(monkeypatch):
+    """Guard: main() must unpack run_gui()'s (root, app) tuple before mainloop."""
+    monkeypatch.setenv("OLLAMA_MOCK", "1")
+    import app
+    from src import gui_tk
+
+    looped = {}
+
+    class FakeRoot:
+        def mainloop(self):
+            looped["yes"] = True
+
+    monkeypatch.setattr(gui_tk, "run_gui", lambda *a, **k: (FakeRoot(), object()))
+    assert app.main([]) == 0
+    assert looped.get("yes") is True

@@ -87,7 +87,7 @@ def main(argv: list[str] | None = None) -> int:
     config, client, session, kind, label = _make()
     from src.gui_tk import run_gui
 
-    root = run_gui(client, session, label)
+    root, _app = run_gui(client, session, label)
     root.mainloop()
     return 0
 
