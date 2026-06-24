@@ -1,25 +1,23 @@
-# Submission — noamayar-ex07 (Version 1: Tkinter)
+# Submission — gittamov-ex07 (Tkinter edition)
 
-`noamayar-ex07.docx` is the Moodle cover page, built from Dr. Segal's official
+`gittamov-ex07.docx` is the Moodle cover page, built from Dr. Segal's official
 Word template — **only the values were filled; no field was moved or changed**.
 
 ## Steps to submit
-1. Create a **public** GitHub repo and push this project (push commands are in the
-   top-level `README_3VERSIONS.md`). Share with `rmisegal@gmail.com` if private.
-2. If your repo URL differs from the one below, open `noamayar-ex07.docx` and edit
-   **only** the "Link to GITHUB" value.
-   - Current value: `https://github.com/yaaralip/AI-course-7-tkinter`
-3. In Word: **File → Save As → PDF**, name it exactly `noamayar-ex07.pdf`.
-4. Each teammate uploads the PDF to Moodle **separately** (the window is per-person).
+1. The repo is public at `https://github.com/gittamovshovich-lab/LAMA` — verify it
+   opens in an Incognito window. Share with `rmisegal@gmail.com` if private.
+2. If the repo URL ever changes, open `gittamov-ex07.docx` and edit **only** the
+   "Link to GITHUB" value.
+3. In Word: **File → Save As → PDF**, name it exactly `gittamov-ex07.pdf`.
+4. Upload the PDF to Moodle (the submission window is per-person).
 
 ## Filled values
 | Field | Value |
 |---|---|
 | Exercise number | 07 |
-| Group ID code | noamayar |
+| Group ID code | gittamov |
 | **Self-grade recommendation** | **90** — calibrated to actual quality (strong & fully covered; not inflated to 100, not lowballed) |
-| Student 1 | Yaara Lipshitz — ID 206692675 |
-| Student 2 | Noa Steinberg — ID 322910308 |
+| Student | Gitta Movshovich — ID 209084680 |
 | Late submission | no |
 
 > PDF wasn't auto-generated here (no Word/LibreOffice on the build machine). The

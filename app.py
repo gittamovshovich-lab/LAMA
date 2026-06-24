@@ -1,4 +1,4 @@
-"""Entry point for the Tkinter local-LLM chat app (noamayar-ex07, version 1).
+"""Entry point for the Tkinter local-LLM chat app (gittamov-ex07, version 1).
 
 Usage
 -----

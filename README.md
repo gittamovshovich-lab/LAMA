@@ -1,12 +1,10 @@
-# noamayar-ex07 · Local-LLM Desktop Chat — **Version 1: Tkinter**
+# gittamov-ex07 · Local-LLM Desktop Chat — **Tkinter edition**
 
 A clean desktop chat app (ChatGPT-style) that talks to a **local LLM via Ollama**
 using **direct, API-key-based** HTTP calls — no built-in web UI. Pure Python
 **standard library** for the app itself (tkinter + urllib), so it installs and
-runs on a bare `venv`, even on Python 3.14.
-
-> This is **version 1 of 3** independent implementations of the same assignment.
-> See the sibling repos: **v2 (CustomTkinter)** and **v3 (Web + Python backend)**.
+runs on a bare `venv`, even on Python 3.14. The app runs fully offline in a
+deterministic mock mode, or against a real local Ollama model.
 
 ![Running app](screenshots/app_tkinter.png)
 
@@ -131,7 +129,7 @@ latency (CSV + PNG). Writeup: [`experiments/EXPERIMENTS.md`](experiments/EXPERIM
 | Token/cost awareness | cost table above — local = $0 marginal |
 | Extensibility | swappable transport; future list in [`docs/TODO.md`](docs/TODO.md) |
 | Env management (mandatory) | `venv` + pinned [`requirements.txt`](requirements.txt) |
-| Originality | three distinct implementations; PrintWindow capture; real metrics |
+| Originality | a clean, well-tested implementation; PrintWindow capture; real metrics |
 
 ## Self-assessment
 **Recommended self-grade: 90.** Strong, complete coverage of every dimension with

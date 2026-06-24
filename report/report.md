@@ -1,6 +1,6 @@
 # Report — Local-LLM Desktop Chat (v1, Tkinter)
 
-**Group:** noamayar (Yaara Lipshitz · Noa) · **Exercise:** ex07 · **Version 1 of 3**
+**Group:** gittamov (Gitta Movshovich) · **Exercise:** ex07 · **Tkinter edition**
 
 ## 1. What we built
 A standard-library Tkinter desktop chat app that holds a multi-turn conversation

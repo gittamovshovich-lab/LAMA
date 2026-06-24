@@ -34,7 +34,7 @@ class ChatApp:
 
     # -- UI construction ----------------------------------------------------
     def _build_ui(self) -> None:
-        self.root.title("noamayar · Local Chat (Ollama)")
+        self.root.title("gittamov · Local Chat (Ollama)")
         self.root.geometry("720x640")
         self.root.configure(bg=BG)
         self.base_font = tkfont.Font(family="Segoe UI", size=11)

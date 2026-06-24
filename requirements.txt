@@ -1,4 +1,4 @@
-# noamayar-ex07 · version 1 (Tkinter) — pinned dependency set.
+# gittamov-ex07 · version 1 (Tkinter) — pinned dependency set.
 #
 # The chat application ITSELF needs no third-party packages: the GUI uses the
 # standard-library `tkinter`, and the Ollama calls use stdlib `urllib`. The

@@ -1,4 +1,4 @@
-# PRD — Local-LLM Desktop Chat (noamayar-ex07, version 1: Tkinter)
+# PRD — Local-LLM Desktop Chat (gittamov-ex07, version 1: Tkinter)
 
 ## 1. Problem & goal
 Build a clean desktop chat application with a graphical interface (in the
