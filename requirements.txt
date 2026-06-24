@@ -1,0 +1,10 @@
+# noamayar-ex07 · version 1 (Tkinter) — pinned dependency set.
+#
+# The chat application ITSELF needs no third-party packages: the GUI uses the
+# standard-library `tkinter`, and the Ollama calls use stdlib `urllib`. The
+# packages below support the engineering deliverables (tests, screenshots,
+# experiment graphs). Install inside a venv:  pip install -r requirements.txt
+pytest>=8.0          # test runner
+pytest-cov>=5.0      # coverage reporting
+pillow>=10.0         # window screenshot capture (tools/screenshot.py, app --screenshot)
+matplotlib>=3.8      # experiment charts (experiments/run_experiments.py)
